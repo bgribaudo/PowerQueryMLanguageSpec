@@ -1,6 +1,6 @@
 # Proposed Power Query M Language Specification Changes
 
-For background on why this document exists, see [Proposed M Language Specification Revisions](https://bengribaudo.com/blog/2026/12/30/7824/proposed-m-language-specification-revisions) on my blog..
+For background on why this document exists, see [Proposed M Language Specification Revisions](https://bengribaudo.com/blog/2026/12/30/7824/proposed-m-language-specification-revisions) on my blog.
 
 # Introduction 
 
